@@ -1,15 +1,13 @@
 public class Calculate{
 
-  public void Add(){
-    int a=10;
-  int b=20;
+  public void Add(int a, int b){
   int c=a+b;
   System.out.println(c);
   }
   public static void main (String[] args){
 
     Calculate obj=new Calculate();
-    obj.Add();
+    obj.Add(10,20);
     
     
  
