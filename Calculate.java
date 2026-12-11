@@ -28,6 +28,9 @@ public class Calculate{
       system.out.println(" Even number");
     }
   }
+  public void getName(){
+    system.out.println("Aparna");
+  }
       
   
   public static void main (String[] args){
