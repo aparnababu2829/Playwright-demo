@@ -16,6 +16,20 @@ public class Calculate{
   int c=a/b;
   System.out.println(c);
   }
+
+  public void EvenNo_or_not(int a)
+  {
+    if(a % 2 == 0)
+    {
+       system.out.println("Even number");
+    }
+    else
+    {
+      system.out.println("Odd numbera');
+    }
+  }
+      
+  
   public static void main (String[] args){
 
     Calculate obj=new Calculate();
@@ -23,7 +37,7 @@ public class Calculate{
     obj.Sub(20,50);
     obj.Mul(8,9);
     obj.div(10,20);
-    
+    obj.EvenNo_or_not()
     
  
   }}
