@@ -19,13 +19,13 @@ public class Calculate{
 
   public void EvenNo_or_not(int a)
   {
-    if(a % 2 == 0)
+    if(a % 2 == 1)
     {
-       system.out.println("Even number");
+       system.out.println("Odd number");
     }
     else
     {
-      system.out.println("Odd numbera');
+      system.out.println(" Even number");
     }
   }
       
